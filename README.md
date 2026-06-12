@@ -97,6 +97,4 @@ The dataset was split into **80% training** and **20% testing** sets. A **Linear
 
 ---
 
-## 👤 Author
 
-* **Nandana Vinothkumar**
